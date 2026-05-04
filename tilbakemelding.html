@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Tilbakemelding</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Story+Script&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main>
+            <nav class="nav-bar">
+                <a class="nav-button" href="index.html">Hjem</a>
+                <a class="nav-button" href="booking.html">Booking</a>
+                <a class="nav-button" href="galleri.html">Galleri</a>
+                <a class="nav-button" href="tilbakemelding.html">Tilbakemelding</a>
+            </nav>
+
+            <section class="form-section background-pastel-pink">
+                <div class="form-container background-pastel-blue">
+                    <div class="form-border-box">
+                        <h2>Vi vil gjerne ha din tilbakemelding!</h2>
+                        <p class="form-description">
+                            Om du har deltatt på en eller flere av våre workshops, ønsker vi gjerne
+                            å høre fra deg! Vi er alltid på utkikk etter forbedringsmuligheter.
+                            Fortell oss hva du mener om tiden din hos oss.
+                        </p>
+
+                        <p class="form-description">
+                            Huk av på en eller flere workshops du har deltatt på:
+                        </p>
+
+                        <form class="form-style">
+                            <div>
+                                <input id="choice1" type="checkbox" />
+                                <label for="choice1">Mosaikk Workshop</label>
+                            </div>
+                            <div>
+                                <input id="choice2" type="checkbox" />
+                                <label for="choice2">Akvarellmaling Workshop</label>
+                            </div>
+
+                            <div>
+                                <input id="choice3" type="checkbox" />
+                                <label for="choice3"> Maling på lærret Workshop</label>
+                            </div>
+
+                            <div class="namebox">
+                                <input id="yourname" type="text" />
+                                <label for="yourname">Ditt navn:</label>
+                            </div>
+
+                            <div class="namebox">
+                                <input id="youremail" type="text" />
+                                <label for="youremail">Din E-post</label>
+                            </div>
+
+                            <div class="namebox">
+                                <input id="yournumber" type="text" />
+                                <label for="yournumber">Ditt Telefonnummer</label>
+                            </div>
+
+                            <div class="form-text-area-container">
+                                <p>
+                                    Skriv litt om din erfaring med våre workshops. Om du har både
+                                    ris og ros, la oss få høre det.
+                                </p>
+                                <textarea class="form-text-area" name="formtext"></textarea>
+                            </div>
+
+                            <div>
+                                <input
+                                    class="submit-box button-border-box button-sub-container background-pastel-green"
+                                    type="submit"
+                                    value="Send inn din tilbakemelding"
+                                />
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <section class="user-feedback-section background-pastel-green">
+                <h2>Se hva andre skriver om oss:</h2>
+
+                <div class="user-feedback-container background-pastel-blue">
+                    <img class="user-image" src="images\user-1.png" alt="image of user" />
+
+                    <p class="feedback-text">
+                        Daniel sier: Craftsvilla er kjempedigg! Jeg lærte kjempemasse
+                    </p>
+                </div>
+
+                <div class="user-feedback-container background-pastel-blue">
+                    <img class="user-image" src="images\user-2.png" alt="image of user" />
+                    <p class="feedback-text">
+                        Lars Sier: Det var veldig lærerikt, og jeg fikk prøve noe jeg alltid hadde
+                        lyst til!
+                    </p>
+                </div>
+
+                <div class="user-feedback-container background-pastel-blue">
+                    <img class="user-image" src="images\user-3.png" alt="image of user" />
+                    <p class="feedback-text">
+                        Jenny Sier: Veldig kjekt med workshop. Jeg fikk slappe helt av og utøve min
+                        kreativitet.
+                    </p>
+                </div>
+            </section>
+
+            <footer class="footer-container">
+                <div class="footer-box">
+                    <h3 class="text-light text-underline">Kontakt-oss:</h3>
+                    <a class="text-light e-mail-link" href="mailto:Craftsvilla@gmail.com"
+                        >Craftsvilla@gmail.com</a
+                    >
+                    <p class="text-light">12 34 56 78</p>
+                </div>
+
+                <div class="footer-social-media-box">
+                    <div class="footer-social-media-header">
+                        <h3 class="text-light text-underline">Social-Media:</h3>
+                    </div>
+
+                    <div class="footer-social-media-logo-box">
+                        <a class="logo-instagram" href="">
+                            <img
+                                class="social-media-logo"
+                                src="images\instagram.svg"
+                                alt="image of instagram logo"
+                            />
+                        </a>
+
+                        <a href="">
+                            <img
+                                class="social-media-logo"
+                                src="images\facebook.svg"
+                                alt="image of instagram logo"
+                            />
+                        </a>
+
+                        <a href="">
+                            <img
+                                class="social-media-logo"
+                                src="images\snapchat.svg"
+                                alt="image of snapchat logo"
+                            />
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-box text">
+                    <h3 class="text-light text-underline">Adresse:</h3>
+                    <p class="text-light">Kunstveien 123</p>
+                    <p class="text-light">0155 Oslo</p>
+                </div>
+            </footer>
+        </main>
+    </body>
+</html>
